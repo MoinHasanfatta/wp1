@@ -1,0 +1,16 @@
+body{
+    background: red;
+}
+h1{
+    background: white;
+    text-align: center;
+    font-size: 3rem;
+    border-radius: 20px;
+    transition: 3s;
+}
+
+h1:hover{
+    background: black;
+    color: yellow;
+    cursor: pointer;
+}
